@@ -1,0 +1,8 @@
+[project]
+name = "password-strength-checker"
+version = "1.0.0"
+description = "Professional cybersecurity password strength checker"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
